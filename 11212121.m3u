@@ -1,7 +1,5 @@
-#EXTINF:-1,jade
-http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8
-#EXTINF:-1,meiya
-http://103.172.187.30:12000/stream/mytv/null-9/master.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru@HD",Russia-1 HD (1080p)
+https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
 #EXTM3U
 #EXTINF:49 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/1280px-HBO_logo.svg.png" group-title="",HBO
 http://141.94.193.53:80/HBO_HD/index.m3u8
